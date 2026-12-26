@@ -12,6 +12,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - run: npm ci
+      # npm ci rejects lockfiles made on Windows: npm leaves out Linux-only optional wasm peers (@emnapi/*).
+      - run: npm install --no-audit --no-fund
       - run: npm run lint
       - run: npm run build
