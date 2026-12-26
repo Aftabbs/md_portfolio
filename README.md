@@ -1,73 +1,33 @@
-# React + TypeScript + Vite
+# mohammedaftab.vercel.app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My portfolio. It's an experience more than a page:
+- **Opening film:** a WebGL particle film you scroll through.
+- **Labs:** try to break an on-device prompt-injection guard, watch an agent check its own answer, grade two answers, and clean a messy table.
+- **Hold the line:** a small game where you are the guardrail.
+- **Ask my agent:** a live agent that answers from my public work and shows its trace.
 
-Currently, two official plugins are available:
+Projects, merged pull requests and notes sync daily from GitHub and Medium. Nothing on the page needs a hand edit.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run it
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run sync      # refresh public/data/site.json (uses `gh auth token` or GITHUB_TOKEN)
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+`npm run build` downloads the guard model into `public/models/` (pinned revision) and builds to `dist/`. `npm run test:e2e` runs the Playwright checks on a desktop and a phone profile.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+The live agent needs `GROQ_API_KEY` in the Vercel environment. Without it, Ask answers from the synced data.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Add a project
+
+Give a public repo the topic `showcase`. It appears after the next daily sync, with a cover drawn from its commit activity.
+
+## Docs
+
+- [Product](docs/PRODUCT.md)
+- [Design](docs/DESIGN.md)
+- [Security](docs/SECURITY.md)
+
+Guard model: [marklkelly/bert-tiny-injection-detector](https://huggingface.co/marklkelly/bert-tiny-injection-detector) (Apache-2.0).
