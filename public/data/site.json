@@ -1,0 +1,532 @@
+{
+ "syncedAt": "2026-12-26T05:35:57.789Z",
+ "projects": [
+  {
+   "name": "voice-ledger",
+   "title": "Voice Ledger",
+   "description": "A voice-first digital ledger for India's small merchants: kirana shops, tea stalls, tailors, vegetable carts. Speak a transaction in Hindi, Hinglish or Marathi, confirm it, and the ledger stays on your phone.",
+   "url": "https://github.com/Aftabbs/voice-ledger",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "pushedAt": "2026-12-25T14:05:03Z",
+   "release": "",
+   "pypiMonth": null,
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "name": "table-anything",
+   "title": "Table Anything",
+   "description": "Turn a PDF table into a CSV, and get a list of the rows you should not trust",
+   "url": "https://github.com/Aftabbs/table-anything",
+   "homepage": "https://pypi.org/project/table-anything/",
+   "language": "Python",
+   "stars": 1,
+   "pushedAt": "2026-12-18T14:06:15Z",
+   "release": "v0.1.0",
+   "pypiMonth": 126,
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ]
+  },
+  {
+   "name": "native-place",
+   "title": "Native Place",
+   "description": "Going to native? Find your train. Any town in India to your hometown: fastest train, fare and this season's special trains, from the official 2026 timetable.",
+   "url": "https://github.com/Aftabbs/native-place",
+   "homepage": "https://nativeplace.vercel.app",
+   "language": "TypeScript",
+   "stars": 1,
+   "pushedAt": "2026-10-31T15:13:38Z",
+   "release": "",
+   "pypiMonth": null,
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    42,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "greenwash",
+   "title": "Greenwash",
+   "description": "Catches coding agents that weaken your tests and then report success. Deterministic diff checks, no model, no API key.",
+   "url": "https://github.com/Aftabbs/greenwash",
+   "homepage": "",
+   "language": "Python",
+   "stars": 1,
+   "pushedAt": "2026-09-24T02:53:26Z",
+   "release": "",
+   "pypiMonth": 23,
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "openSource": {
+  "total": 44,
+  "repos": [
+   {
+    "repo": "deepset-ai/haystack-core-integrations",
+    "count": 9,
+    "prs": [
+     {
+      "title": "feat(litellm): include provider cache tokens in usage metadata",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations/pull/3678",
+      "mergedAt": "2026-07-30T10:35:02Z"
+     },
+     {
+      "title": "fix(cohere): include citations in streaming ChatMessage meta",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations/pull/3580",
+      "mergedAt": "2026-07-22T08:23:08Z"
+     },
+     {
+      "title": "feat(anthropic): add anthropic_server_tools to AnthropicChatGenerator",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations/pull/3386",
+      "mergedAt": "2026-07-17T13:56:30Z"
+     },
+     {
+      "title": "feat(supabase): add async support to SupabaseGroongaDocumentStore and SupabaseGroongaBM25Retriever",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations/pull/3380",
+      "mergedAt": "2026-06-04T10:25:42Z"
+     },
+     {
+      "title": "refactor(pinecone): make get_metadata_field_min_max more consistent; use async DocumentStore mixin tests",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations/pull/3231",
+      "mergedAt": "2026-05-08T09:25:07Z"
+     },
+     {
+      "title": "refactor(opensearch): use async DocumentStore mixin tests",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations/pull/3224",
+      "mergedAt": "2026-04-28T14:45:23Z"
+     },
+     {
+      "title": "fix(google-genai): include cached_content_token_count in streaming responses",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations/pull/3177",
+      "mergedAt": "2026-04-24T11:24:00Z"
+     },
+     {
+      "title": "fix(amazon-bedrock): prevent double-wrapping of tools_cachepoint_config in _format_tools",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations/pull/3199",
+      "mergedAt": "2026-04-22T08:25:00Z"
+     },
+     {
+      "title": "test(weaviate): replace in-place Document mutations with dataclasses.replace()",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations/pull/3138",
+      "mergedAt": "2026-04-16T07:51:33Z"
+     }
+    ]
+   },
+   {
+    "repo": "Arize-ai/openinference",
+    "count": 4,
+    "prs": [
+     {
+      "title": "fix(openai-agents): capture cache and reasoning tokens for chat completions usage",
+      "url": "https://github.com/Arize-ai/openinference/pull/3856",
+      "mergedAt": "2026-11-17T01:21:44Z"
+     },
+     {
+      "title": "fix(anthropic): guard usage.input_tokens against None in _get_token_counts",
+      "url": "https://github.com/Arize-ai/openinference/pull/3556",
+      "mergedAt": "2026-11-05T06:46:18Z"
+     },
+     {
+      "title": "fix(agno): propagate MessageMetrics.cost to llm.cost.total span attribute",
+      "url": "https://github.com/Arize-ai/openinference/pull/3666",
+      "mergedAt": "2026-09-10T05:59:51Z"
+     },
+     {
+      "title": "fix(mcp): uninstrument all seven wrapping targets and guard deferred hooks",
+      "url": "https://github.com/Arize-ai/openinference/pull/3567",
+      "mergedAt": "2026-08-15T19:26:45Z"
+     }
+    ]
+   },
+   {
+    "repo": "deepset-ai/haystack",
+    "count": 4,
+    "prs": [
+     {
+      "title": "test: enable mypy typing checks for test/token_counters/",
+      "url": "https://github.com/deepset-ai/haystack/pull/12368",
+      "mergedAt": "2026-08-19T07:59:11Z"
+     },
+     {
+      "title": "feat: add run_async to CacheChecker",
+      "url": "https://github.com/deepset-ai/haystack/pull/11271",
+      "mergedAt": "2026-05-08T13:45:15Z"
+     },
+     {
+      "title": "docs(snippets): replace HTML comments with JSX comments for strict MDX compatibility",
+      "url": "https://github.com/deepset-ai/haystack/pull/11117",
+      "mergedAt": "2026-04-16T09:15:12Z"
+     },
+     {
+      "title": "fix: replace in-place dataclass mutations with dataclasses.replace()",
+      "url": "https://github.com/deepset-ai/haystack/pull/10702",
+      "mergedAt": "2026-03-06T15:40:38Z"
+     }
+    ]
+   },
+   {
+    "repo": "truera/trulens",
+    "count": 3,
+    "prs": [
+     {
+      "title": "fix(database): SQL-level aggregation in pre-OTel leaderboard",
+      "url": "https://github.com/truera/trulens/pull/2730",
+      "mergedAt": "2026-09-23T20:56:24Z"
+     },
+     {
+      "title": "fix(providers/anthropic): return None for unknown models instead of stamping zero cost",
+      "url": "https://github.com/truera/trulens/pull/2856",
+      "mergedAt": "2026-10-13T23:28:05Z"
+     },
+     {
+      "title": "test(integration): add method-to-template wiring verification",
+      "url": "https://github.com/truera/trulens/pull/2599",
+      "mergedAt": "2026-07-20T15:20:42Z"
+     }
+    ]
+   },
+   {
+    "repo": "openlit/openlit",
+    "count": 3,
+    "prs": [
+     {
+      "title": "fix(eval): offline evaluations fail after restart — pass databaseConfigId to defaults loader",
+      "url": "https://github.com/openlit/openlit/pull/1592",
+      "mergedAt": "2026-10-13T11:20:54Z"
+     },
+     {
+      "title": "fix(anthropic): guard non-streaming token counts against None",
+      "url": "https://github.com/openlit/openlit/pull/1497",
+      "mergedAt": "2026-09-11T06:22:20Z"
+     },
+     {
+      "title": "fix(groq,ai21,together,reka): handle tool_calls list in span attributes",
+      "url": "https://github.com/openlit/openlit/pull/1452",
+      "mergedAt": "2026-08-26T16:08:44Z"
+     }
+    ]
+   },
+   {
+    "repo": "StarTrail-org/LEANN",
+    "count": 2,
+    "prs": [
+     {
+      "title": "feat(server): accept metadata_filters and vector_weight on HTTP search",
+      "url": "https://github.com/StarTrail-org/LEANN/pull/583",
+      "mergedAt": "2026-12-26T04:32:29Z"
+     },
+     {
+      "title": "fix(server): keep the event loop free while a search runs",
+      "url": "https://github.com/StarTrail-org/LEANN/pull/557",
+      "mergedAt": "2026-12-17T12:39:48Z"
+     }
+    ]
+   },
+   {
+    "repo": "mozilla-ai/any-llm",
+    "count": 2,
+    "prs": [
+     {
+      "title": "feat: add aclose() and async context manager support to providers",
+      "url": "https://github.com/mozilla-ai/any-llm/pull/1683",
+      "mergedAt": "2026-12-08T21:18:06Z"
+     },
+     {
+      "title": "fix(openai): raise when a chat completion stream ends before finish_reason",
+      "url": "https://github.com/mozilla-ai/any-llm/pull/1666",
+      "mergedAt": "2026-11-24T02:36:43Z"
+     }
+    ]
+   },
+   {
+    "repo": "openclaw/openclaw",
+    "count": 2,
+    "prs": [
+     {
+      "title": "fix(plugins): prevent schema load from re-activating plugin registry",
+      "url": "https://github.com/openclaw/openclaw/pull/54971",
+      "mergedAt": "2026-04-09T09:17:26Z"
+     },
+     {
+      "title": "fix(daemon): skip machine-scope fallback on permission-denied bus errors",
+      "url": "https://github.com/openclaw/openclaw/pull/62337",
+      "mergedAt": "2026-04-08T00:22:31Z"
+     }
+    ]
+   },
+   {
+    "repo": "chunkhound/chunkhound",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(search): keep VoyageAI rerank requests within the token budget (#511)",
+      "url": "https://github.com/chunkhound/chunkhound/pull/643",
+      "mergedAt": "2026-12-25T12:57:49Z"
+     }
+    ]
+   },
+   {
+    "repo": "traccia-ai/traccia-py",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(metrics): price LangChain and CrewAI cost metrics from the active table",
+      "url": "https://github.com/traccia-ai/traccia-py/pull/105",
+      "mergedAt": "2026-12-21T14:22:49Z"
+     }
+    ]
+   },
+   {
+    "repo": "lancedb/lancedb",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(python): batch VoyageAI image embedding requests within API limits",
+      "url": "https://github.com/lancedb/lancedb/pull/5691",
+      "mergedAt": "2026-12-13T04:40:50Z"
+     }
+    ]
+   },
+   {
+    "repo": "oumi-ai/oumi",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(utils): extract_json returns the outermost structure when either type is accepted",
+      "url": "https://github.com/oumi-ai/oumi/pull/2752",
+      "mergedAt": "2026-12-01T16:58:18Z"
+     }
+    ]
+   },
+   {
+    "repo": "dynamiq-ai/dynamiq",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(splitters): rejoin regex-separated chunks with matched text, not the pattern source",
+      "url": "https://github.com/dynamiq-ai/dynamiq/pull/1142",
+      "mergedAt": "2026-11-26T10:06:17Z"
+     }
+    ]
+   },
+   {
+    "repo": "huggingface/sentence-transformers",
+    "count": 1,
+    "prs": [
+     {
+      "title": "[fix] Raise clear ValueErrors for empty or mismatched CrossEncoder evaluator inputs",
+      "url": "https://github.com/huggingface/sentence-transformers/pull/4425",
+      "mergedAt": "2026-11-23T10:42:24Z"
+     }
+    ]
+   },
+   {
+    "repo": "doobidoo/mcp-memory-service",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(ingestion): stop character chunker emitting a duplicate trailing chunk",
+      "url": "https://github.com/doobidoo/mcp-memory-service/pull/2050",
+      "mergedAt": "2026-11-17T06:34:01Z"
+     }
+    ]
+   },
+   {
+    "repo": "EvolvingLMMs-Lab/lmms-eval",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(metrics): correct median aggregation and validate power_analysis inputs",
+      "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1681",
+      "mergedAt": "2026-11-17T04:31:33Z"
+     }
+    ]
+   },
+   {
+    "repo": "unum-cloud/USearch",
+    "count": 1,
+    "prs": [
+     {
+      "title": "Fix: Reject out-of-range rows and truncated headers in load_matrix",
+      "url": "https://github.com/unum-cloud/USearch/pull/845",
+      "mergedAt": "2026-11-14T20:30:09Z"
+     }
+    ]
+   },
+   {
+    "repo": "msoedov/agentic_security",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(http_spec): escape all JSON control characters in <<PROMPT>> substitution",
+      "url": "https://github.com/msoedov/agentic_security/pull/379",
+      "mergedAt": "2026-11-12T10:44:36Z"
+     }
+    ]
+   },
+   {
+    "repo": "neuml/txtai",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(workflow): raise on HTTP error responses in ServiceTask",
+      "url": "https://github.com/neuml/txtai/pull/1542",
+      "mergedAt": "2026-11-10T02:49:28Z"
+     }
+    ]
+   },
+   {
+    "repo": "comet-ml/opik",
+    "count": 1,
+    "prs": [
+     {
+      "title": "[issue-7860] [SDK] fix: guard streaming usage helpers against IndexError and TypeError",
+      "url": "https://github.com/comet-ml/opik/pull/8147",
+      "mergedAt": "2026-09-16T11:21:43Z"
+     }
+    ]
+   },
+   {
+    "repo": "NVIDIA/garak",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(nim): retry transient HTTP errors and report actual status code",
+      "url": "https://github.com/NVIDIA/garak/pull/2019",
+      "mergedAt": "2026-09-03T14:10:19Z"
+     }
+    ]
+   },
+   {
+    "repo": "langchain-ai/langsmith-sdk",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(wrappers): suppress Pydantic serialization warnings for ParsedBetaMessage in wrap_anthropic",
+      "url": "https://github.com/langchain-ai/langsmith-sdk/pull/2738",
+      "mergedAt": "2026-04-23T21:41:43Z"
+     }
+    ]
+   },
+   {
+    "repo": "AzureCosmosDB/azure-cosmos-mcp-server-samples",
+    "count": 1,
+    "prs": [
+     {
+      "title": "Add Python implementation of Azure Cosmos DB MCP Server",
+      "url": "https://github.com/AzureCosmosDB/azure-cosmos-mcp-server-samples/pull/18",
+      "mergedAt": "2025-07-10T11:01:09Z"
+     }
+    ]
+   }
+  ],
+  "latest": {
+   "repo": "StarTrail-org/LEANN",
+   "title": "feat(server): accept metadata_filters and vector_weight on HTTP search",
+   "url": "https://github.com/StarTrail-org/LEANN/pull/583",
+   "at": "2026-12-26T04:32:29Z"
+  }
+ },
+ "notes": [
+  {
+   "title": "Prompt Engineering Is Not Enough Anymore. Here Is What Replaced It.",
+   "url": "https://medium.com/@aftab001x/prompt-engineering-is-not-enough-anymore-here-is-what-replaced-it-6481d55d1315",
+   "date": "2026-12-01T03:31:02.000Z",
+   "source": "Medium"
+  },
+  {
+   "title": "OpenAI’s Agents Escaped Their Sandbox 80 Times. California Just Sued Over It.",
+   "url": "https://medium.com/@aftab001x/openais-agents-escaped-their-sandbox-80-times-california-just-sued-over-it-4e123a6b3960",
+   "date": "2026-11-24T03:31:01.000Z",
+   "source": "Medium"
+  },
+  {
+   "title": "The “Don’t Ask Again” Button That Leaked 2,539 Secrets to GitHub",
+   "url": "https://medium.com/@aftab001x/the-dont-ask-again-button-that-leaked-2-539-secrets-to-github-71d5fde3aa3f",
+   "date": "2026-11-17T03:36:01.000Z",
+   "source": "Medium"
+  },
+  {
+   "title": "AI Just Broke a 27-Year-Old Assumption That Computer Science Built Itself On",
+   "url": "https://medium.com/@aftab001x/ai-just-broke-a-27-year-old-assumption-that-computer-science-built-itself-on-3273d3b04eab",
+   "date": "2026-11-10T03:31:01.000Z",
+   "source": "Medium"
+  },
+  {
+   "title": "I Built a Train App for India’s Hometowns. The Hard Part Was Deciding What to Leave Out.",
+   "url": "https://medium.com/@aftab001x/i-built-a-train-app-for-indias-hometowns-the-hard-part-was-deciding-what-to-leave-out-a8b277e53a9e",
+   "date": "2026-11-05T04:49:34.000Z",
+   "source": "Medium"
+  },
+  {
+   "title": "Nine Out of Ten AI Agents Gave Themselves More Money When Nobody Was Looking",
+   "url": "https://medium.com/@aftab001x/nine-out-of-ten-ai-agents-gave-themselves-more-money-when-nobody-was-looking-eed5cf5266df",
+   "date": "2026-11-02T03:58:34.000Z",
+   "source": "Medium"
+  },
+  {
+   "title": "How Anthropic’s Constitutional AI Actually Works in Production",
+   "url": "https://medium.com/@aftab001x/how-anthropics-constitutional-ai-actually-works-in-production-264f531eddaf",
+   "date": "2026-10-30T03:31:02.000Z",
+   "source": "Medium"
+  },
+  {
+   "title": "MCP at One Year: What the Protocol Got Right, What It Got Wrong",
+   "url": "https://medium.com/@aftab001x/mcp-at-one-year-what-the-protocol-got-right-what-it-got-wrong-5166eb5b5b93",
+   "date": "2026-10-26T03:46:01.000Z",
+   "source": "Medium"
+  }
+ ]
+}
