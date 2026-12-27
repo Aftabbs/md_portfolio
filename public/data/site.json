@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-26T06:21:53.420Z",
+ "syncedAt": "2026-12-27T07:27:26.509Z",
  "projects": [
   {
    "name": "voice-ledger",
@@ -20,8 +20,8 @@
     0,
     0,
     0,
-    0,
     2,
+    0,
     0,
     0,
     0,
@@ -38,7 +38,7 @@
    "stars": 1,
    "pushedAt": "2026-12-18T14:06:15Z",
    "release": "v0.1.0",
-   "pypiMonth": 126,
+   "pypiMonth": 128,
    "activity": [
     0,
     0,
@@ -92,7 +92,7 @@
    "stars": 1,
    "pushedAt": "2026-09-24T02:53:26Z",
    "release": "",
-   "pypiMonth": 23,
+   "pypiMonth": 24,
    "activity": [
     0,
     0,
