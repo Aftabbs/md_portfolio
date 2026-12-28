@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-27T07:27:26.509Z",
+ "syncedAt": "2026-12-28T08:24:07.377Z",
  "projects": [
   {
    "name": "voice-ledger",
@@ -12,21 +12,7 @@
    "pushedAt": "2026-12-25T14:05:03Z",
    "release": "",
    "pypiMonth": null,
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    2
-   ]
+   "activity": []
   },
   {
    "name": "table-anything",
@@ -38,22 +24,8 @@
    "stars": 1,
    "pushedAt": "2026-12-18T14:06:15Z",
    "release": "v0.1.0",
-   "pypiMonth": 128,
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    6
-   ]
+   "pypiMonth": 132,
+   "activity": []
   },
   {
    "name": "native-place",
@@ -66,21 +38,7 @@
    "pushedAt": "2026-10-31T15:13:38Z",
    "release": "",
    "pypiMonth": null,
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    42,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "greenwash",
@@ -92,22 +50,8 @@
    "stars": 1,
    "pushedAt": "2026-09-24T02:53:26Z",
    "release": "",
-   "pypiMonth": 24,
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0
-   ]
+   "pypiMonth": 23,
+   "activity": []
   }
  ],
  "openSource": {
