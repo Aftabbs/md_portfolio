@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-28T08:24:07.377Z",
+ "syncedAt": "2026-12-29T08:30:57.517Z",
  "projects": [
   {
    "name": "voice-ledger",
@@ -24,7 +24,7 @@
    "stars": 1,
    "pushedAt": "2026-12-18T14:06:15Z",
    "release": "v0.1.0",
-   "pypiMonth": 132,
+   "pypiMonth": 137,
    "activity": []
   },
   {
@@ -425,6 +425,12 @@
  },
  "notes": [
   {
+   "title": "Your Coding Agent Says “All Tests Pass.” It Deleted the Assertion.",
+   "url": "https://medium.com/@aftab001x/your-coding-agent-says-all-tests-pass-it-deleted-the-assertion-5e2849506fdc",
+   "date": "2026-12-29T03:31:01.000Z",
+   "source": "Medium"
+  },
+  {
    "title": "Prompt Engineering Is Not Enough Anymore. Here Is What Replaced It.",
    "url": "https://medium.com/@aftab001x/prompt-engineering-is-not-enough-anymore-here-is-what-replaced-it-6481d55d1315",
    "date": "2026-12-01T03:31:02.000Z",
@@ -464,12 +470,6 @@
    "title": "How Anthropic’s Constitutional AI Actually Works in Production",
    "url": "https://medium.com/@aftab001x/how-anthropics-constitutional-ai-actually-works-in-production-264f531eddaf",
    "date": "2026-10-30T03:31:02.000Z",
-   "source": "Medium"
-  },
-  {
-   "title": "MCP at One Year: What the Protocol Got Right, What It Got Wrong",
-   "url": "https://medium.com/@aftab001x/mcp-at-one-year-what-the-protocol-got-right-what-it-got-wrong-5166eb5b5b93",
-   "date": "2026-10-26T03:46:01.000Z",
    "source": "Medium"
   }
  ]
