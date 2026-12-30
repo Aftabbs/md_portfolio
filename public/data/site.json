@@ -1,6 +1,19 @@
 {
- "syncedAt": "2026-12-29T08:30:57.517Z",
+ "syncedAt": "2026-12-30T08:05:12.377Z",
  "projects": [
+  {
+   "name": "launch-anything",
+   "title": "Launch Anything",
+   "description": "Check whether a GitHub repo is ready to launch: README, demo GIF, social preview, links, licence and secrets.",
+   "url": "https://github.com/Aftabbs/launch-anything",
+   "homepage": "",
+   "language": "Python",
+   "stars": 0,
+   "pushedAt": "2026-12-30T04:45:51Z",
+   "release": "v0.1.0",
+   "pypiMonth": null,
+   "activity": []
+  },
   {
    "name": "voice-ledger",
    "title": "Voice Ledger",
@@ -24,7 +37,7 @@
    "stars": 1,
    "pushedAt": "2026-12-18T14:06:15Z",
    "release": "v0.1.0",
-   "pypiMonth": 137,
+   "pypiMonth": 138,
    "activity": []
   },
   {
