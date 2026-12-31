@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-30T08:05:12.377Z",
+ "syncedAt": "2026-12-31T08:06:43.373Z",
  "projects": [
   {
    "name": "launch-anything",
@@ -11,7 +11,7 @@
    "stars": 0,
    "pushedAt": "2026-12-30T04:45:51Z",
    "release": "v0.1.0",
-   "pypiMonth": null,
+   "pypiMonth": 114,
    "activity": []
   },
   {
@@ -37,7 +37,7 @@
    "stars": 1,
    "pushedAt": "2026-12-18T14:06:15Z",
    "release": "v0.1.0",
-   "pypiMonth": 138,
+   "pypiMonth": 139,
    "activity": []
   },
   {
@@ -68,7 +68,7 @@
   }
  ],
  "openSource": {
-  "total": 44,
+  "total": 45,
   "repos": [
    {
     "repo": "deepset-ai/haystack-core-integrations",
@@ -264,6 +264,17 @@
     ]
    },
    {
+    "repo": "schmitech/orbit",
+    "count": 1,
+    "prs": [
+     {
+      "title": "fix(chroma): run blocking client calls off the event loop",
+      "url": "https://github.com/schmitech/orbit/pull/523",
+      "mergedAt": "2026-12-31T02:33:25Z"
+     }
+    ]
+   },
+   {
     "repo": "chunkhound/chunkhound",
     "count": 1,
     "prs": [
@@ -430,10 +441,10 @@
    }
   ],
   "latest": {
-   "repo": "StarTrail-org/LEANN",
-   "title": "feat(server): accept metadata_filters and vector_weight on HTTP search",
-   "url": "https://github.com/StarTrail-org/LEANN/pull/583",
-   "at": "2026-12-26T04:32:29Z"
+   "repo": "schmitech/orbit",
+   "title": "fix(chroma): run blocking client calls off the event loop",
+   "url": "https://github.com/schmitech/orbit/pull/523",
+   "at": "2026-12-31T02:33:25Z"
   }
  },
  "notes": [
