@@ -1,5 +1,5 @@
 {
- "syncedAt": "2027-01-01T08:36:46.397Z",
+ "syncedAt": "2027-01-02T07:55:58.152Z",
  "projects": [
   {
    "name": "launch-anything",
@@ -11,8 +11,22 @@
    "stars": 0,
    "pushedAt": "2026-12-30T04:45:51Z",
    "release": "v0.1.0",
-   "pypiMonth": 120,
-   "activity": []
+   "pypiMonth": 131,
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8
+   ]
   },
   {
    "name": "voice-ledger",
@@ -25,7 +39,21 @@
    "pushedAt": "2026-12-25T14:05:03Z",
    "release": "",
    "pypiMonth": null,
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
   },
   {
    "name": "table-anything",
@@ -38,7 +66,21 @@
    "pushedAt": "2026-12-18T14:06:15Z",
    "release": "v0.1.0",
    "pypiMonth": 139,
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ]
   },
   {
    "name": "native-place",
@@ -51,7 +93,21 @@
    "pushedAt": "2026-10-31T15:13:38Z",
    "release": "",
    "pypiMonth": null,
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    42,
+    0,
+    0
+   ]
   },
   {
    "name": "greenwash",
@@ -63,12 +119,26 @@
    "stars": 1,
    "pushedAt": "2026-09-24T02:53:26Z",
    "release": "",
-   "pypiMonth": 23,
-   "activity": []
+   "pypiMonth": 22,
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
   }
  ],
  "openSource": {
-  "total": 45,
+  "total": 47,
   "repos": [
    {
     "repo": "deepset-ai/haystack-core-integrations",
@@ -216,6 +286,22 @@
     ]
    },
    {
+    "repo": "schmitech/orbit",
+    "count": 2,
+    "prs": [
+     {
+      "title": "fix(qdrant): run blocking client calls off the event loop",
+      "url": "https://github.com/schmitech/orbit/pull/527",
+      "mergedAt": "2027-01-02T02:38:21Z"
+     },
+     {
+      "title": "fix(chroma): run blocking client calls off the event loop",
+      "url": "https://github.com/schmitech/orbit/pull/523",
+      "mergedAt": "2026-12-31T02:33:25Z"
+     }
+    ]
+   },
+   {
     "repo": "StarTrail-org/LEANN",
     "count": 2,
     "prs": [
@@ -264,13 +350,13 @@
     ]
    },
    {
-    "repo": "schmitech/orbit",
+    "repo": "DemonDamon/AgenticX",
     "count": 1,
     "prs": [
      {
-      "title": "fix(chroma): run blocking client calls off the event loop",
-      "url": "https://github.com/schmitech/orbit/pull/523",
-      "mergedAt": "2026-12-31T02:33:25Z"
+      "title": "fix(llms): classify provider failures by status and whole words",
+      "url": "https://github.com/DemonDamon/AgenticX/pull/597",
+      "mergedAt": "2027-01-01T17:14:18Z"
      }
     ]
    },
@@ -442,9 +528,9 @@
   ],
   "latest": {
    "repo": "schmitech/orbit",
-   "title": "fix(chroma): run blocking client calls off the event loop",
-   "url": "https://github.com/schmitech/orbit/pull/523",
-   "at": "2026-12-31T02:33:25Z"
+   "title": "fix(qdrant): run blocking client calls off the event loop",
+   "url": "https://github.com/schmitech/orbit/pull/527",
+   "at": "2027-01-02T02:38:21Z"
   }
  },
  "notes": [
